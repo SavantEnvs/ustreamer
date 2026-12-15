@@ -1,0 +1,4 @@
+GET /snapshot?allow_offline=1 HTTP/1.1
+Host: x
+X-Forwarded-For: 10.0.0.1, 10.0.0.2
+

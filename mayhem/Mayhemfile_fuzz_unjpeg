@@ -1,0 +1,9 @@
+project: savantenvs/ustreamer
+target: fuzz_unjpeg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_unjpeg/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_unjpeg
+    libfuzzer: true
+    timeout: 5
