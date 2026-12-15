@@ -1,0 +1,9 @@
+project: savantenvs/ustreamer
+target: fuzz_static_path
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_static_path/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_static_path
+    libfuzzer: true
+    timeout: 5

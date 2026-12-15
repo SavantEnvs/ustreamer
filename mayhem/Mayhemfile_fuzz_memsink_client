@@ -1,0 +1,9 @@
+project: savantenvs/ustreamer
+target: fuzz_memsink_client
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_memsink_client/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_memsink_client
+    libfuzzer: true
+    timeout: 5
